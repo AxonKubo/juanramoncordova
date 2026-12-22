@@ -1,15 +1,27 @@
 ---
-import Social from './Social.astro';
+
 ---
 <style>
   footer {
     display: flex;
     gap: 1rem;
     margin-top: 2rem;
+    background-color: #0A192F;
+  }
+  .cita-previa {
+    color: #64748B;
+  }
+  .copy {
+    color: #94A3B8;
   }
 </style>
 <footer>
-    <Social platform="twitter" username="astrodotbuild" />
-    <Social platform="github" username="withastro" />
-    <Social platform="youtube" username="astrodotbuild" />
+    <section>
+      <h1 style="color: #FFF; font-size: 1rem;">Lic. Juan Ram&oacute;n C&oacute;rdova</h1>
+      <h2 style="color: #94A3B8; font-size: 0.75rem;">Psic&oacute;logo Clinico Familiar y Coach Profesional - JVPP 2951</h2>
+    </section>
+    <section>
+      <div class="copy">&copy; 2026 Lic. Juan Ram&oacute;n Cord&oacute;va. Todos los derechos reservados</div>
+      <div class="cita-previa">Colonia Escal&oacute;n, San Salvador, El Salvador - Atenci&oacute;n Presencial y Online con Cita Previa</div>
+    </section>
 </footer>
