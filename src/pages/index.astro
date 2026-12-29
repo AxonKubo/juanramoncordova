@@ -1,7 +1,33 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-const pageTitle = "Home Page!";
+const pageTitle = "Home Page";
 ---
 <BaseLayout pageTitle={pageTitle}>
-  <h2>My awesome blog subtitle</h2>
+  <main>
+    <section class="hero">
+      <div>
+        <p>Psicolog&iacute;a cl&iacute;nica y coach de vida</p>
+        <p>Su bienestar emocional merece atenci&oacute;n</p>
+        <p>Atenci&oacute;n Psicol&oacute;gica</p>
+        <ul>
+          <li>Individual</li>
+          <li>De pareja</li>
+          <li>Familiar</li>
+        </ul>
+        <p>Un espacio para comprender, afrontar y construir nuevas respuestas.</p>
+        <button>Contactar por WhatsApp</button>
+        <button>+503 2264-6238</button>
+        <ul>
+          <li>Atenci&oacute;n presencial y online</li>
+          <li>Col. Escal&oacute;n, San Salvador</li>
+          <li>Atenci&oacute;n con cita previa</li>
+        </ul>
+      </div>
+      <div class="portrait"><img src="jrc.jpg" alt=""></div>
+    </section>
+    <section class="contact">contact</section>
+    <section class="services">services</section>
+    <section class="book-shelf">book shelf</section>
+    <section class="contact-info">contact info</section>
+  </main>
 </BaseLayout>

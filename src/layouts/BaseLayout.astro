@@ -3,8 +3,6 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-
-//const pageTitle = "Juan Ramon Cordova";
 const { pageTitle } = Astro.props;
 ---
 <html lang="en">
@@ -19,14 +17,11 @@ const { pageTitle } = Astro.props;
 	<body>
 
 		<Header />
-
 		<h1>{pageTitle}</h1>
         <slot />
 		<Footer />
-  <script>
- 
-
-    import "../scripts/menu.js";
-  </script>
+  		<script>
+			import "../scripts/menu.js";
+  		</script>
 	</body>
 </html>
