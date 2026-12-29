@@ -1,3 +1,13 @@
+:root{
+  --navy: #07162C;
+  --dark: #0A192F;
+  --cobalt: #0D52BD;
+  --primary: #0052CC;
+  --cyan: #00D2FF;
+  --turquoise: #00B4D8;
+  --ice: #F4F8FC;
+}
+
 html {
   background-color: #f1f5f9;
   font-family: sans-serif;
@@ -19,6 +29,8 @@ h1 {
   margin: 1rem 0;
   font-size: 2.5rem;
 }
+
+
 
 /* nav styles */
 
@@ -89,6 +101,17 @@ h1 {
       padding: 0;
       margin: 0;
     }
+    .location {
+      display: flex;
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      li {
+        font-size: 0.75rem;
+      }
+      
+    }
   }
   .portrait{
     flex: 1;
@@ -100,4 +123,50 @@ h1 {
       border-radius: 1rem;
     }
   }
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* gap-3 (12px) */
+  background-color: #ffffff; /* bg-white */
+  padding: 0.875rem; /* p-3.5 (14px) */
+  border-radius: 1rem; /* rounded-2xl (16px) */
+  border: 1px solid #eff6ff; /* border border-blue-50 */
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+  list-style: none; /* Evita viñetas por defecto del <li> */
+}
+
+.feature-icon {
+  width: 1.75rem; /* w-7 (28px) */
+  height: 1.75rem; /* h-7 (28px) */
+  border-radius: 9999px; /* rounded-full */
+  background-color: var(--cobalt); /* bg-brand-cobalt */
+  color: #ffffff; /* text-white */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0; /* shrink-0 */
+}
+
+.feature-text {
+  font-size: 1rem; /* text-base (16px) */
+  line-height: 1.5rem;
+  font-weight: 700; /* font-bold */
+  color: var(--navy); /* text-brand-navy */
+}
+
+.badge-primary {
+  display: inline-block;
+  background-color: var(--primary); /* bg-brand-primary */
+  color: #ffffff; /* text-white */
+  font-size: 0.75rem; /* text-xs (12px) */
+  line-height: 1rem; /* line-height por defecto de text-xs (16px) */
+  font-weight: 700; /* font-bold */
+  text-transform: uppercase; /* uppercase */
+  letter-spacing: 0.05em; /* tracking-wider */
+  padding: 0.375rem 1rem; /* py-1.5 (6px) px-4 (16px) */
+  border-radius: 9999px; /* rounded-full */
+  margin-bottom: 1.25rem; /* mb-5 (20px) */
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
 }
